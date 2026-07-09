@@ -11,6 +11,8 @@ void loginuser();
 int main()
 {
     int choice;
+    while(true)
+        {       
     cout<<"---------------------------------------"<<endl;
     cout<<"REGISTRATION FORM"<<endl;
     cout<<"---------------------------------------"<<endl;
@@ -29,10 +31,10 @@ int main()
         break;
         case 3:
         cout<<"thankyou"<<endl;
-        break;
+        return 0;
         default:
         cout<<"invalid input"<<endl;
-    }
+    }}
 
 }
 void registeruser()
